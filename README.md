@@ -113,7 +113,7 @@ picks one reads the whole page in it — the records from the package, the
 texts from here. So each kind of website names, in `namespaces.json` under
 `languages`, the languages its websites offer, and **every section that kind
 receives has to be complete in each of them**. The shared sections are in
-every bundle, so they need the union: today `ar cs de el en es fr it pt se tr`.
+every bundle, so they need the union: today `ar cs de el en es fr it pt sv tr`.
 The automatic check refuses a section that is missing a language, or an entry
 in one, that a website of that kind offers.
 
@@ -121,8 +121,11 @@ To add a language a website is about to offer: add it to the kind's list,
 then create the file in every section that kind receives. [`sources.md`](sources.md)
 says where the existing translations came from.
 
-`se` is Swedish: the data packages declare it with the legacy code, and the
-websites match codes as written, so the file is named after what they say.
+A file is named after the language's ISO 639-1 code (`sv` for Swedish, `sl`
+for Slovenian, `zh` for Chinese), the code the data packages declare: they
+convert the inventory's three-letter ids through a fixed ISO table. Never
+name one after a legacy MWNF code (legacy's `se` for Swedish), even where a
+legacy source row carries one.
 
 ## For developers
 

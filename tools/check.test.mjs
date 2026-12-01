@@ -157,6 +157,15 @@ describe('the dictionary', () => {
     assert.match(messagesOf(checkDictionary(dir)), /core\/en\.json\*\* is missing/)
   })
 
+  it('rejects a file named after a legacy MWNF code, naming the ISO one', () => {
+    for (const [legacy, iso] of [['se', 'sv'], ['ch', 'zh'], ['si', 'sl']]) {
+      const result = checkDictionary(
+        dictionary({ [`core/${legacy}.json`]: { 'core.nav.home': 'Hem' } })
+      )
+      assert.match(messagesOf(result), new RegExp(`core/${legacy}\\.json.*legacy MWNF.*\`${iso}\\.json\``))
+    }
+  })
+
   it('rejects an entry a translation invents', () => {
     const result = checkDictionary(
       dictionary({ 'core/fr.json': { 'core.nav.away': 'Ailleurs' } })

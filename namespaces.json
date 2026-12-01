@@ -13,15 +13,15 @@
     "search": ["core", "layout", "catalogue", "search"]
   },
   "languages": {
-    "standalone": ["ar", "cs", "de", "el", "en", "es", "fr", "it", "pt", "se", "tr"],
+    "standalone": ["ar", "cs", "de", "el", "en", "es", "fr", "it", "pt", "sv", "tr"],
     "gallery": ["ar", "de", "en", "es", "fr"],
     "exhibition": ["en"],
-    "minisite": ["ar", "de", "en", "es", "fr", "it", "pt", "se", "tr"],
+    "minisite": ["ar", "de", "en", "es", "fr", "it", "pt", "sv", "tr"],
     "minisiteBaroque": ["en", "it"],
     "minisiteSharingHistory": ["en"],
     "minisiteArtIntro": ["ar", "en", "es", "fr"],
     "publications": ["en"],
     "travels": ["de", "en", "es", "fr", "it", "pt", "tr"],
-    "search": ["ar", "cs", "de", "el", "en", "es", "fr", "it", "pt", "se", "tr"]
+    "search": ["ar", "cs", "de", "el", "en", "es", "fr", "it", "pt", "sv", "tr"]
   }
 }
