@@ -1,3 +1,15 @@
+## 7.0.0 (2026-12-01)
+
+Swedish is `sv`, its ISO 639-1 code, no longer legacy MWNF's `se` (the ISO code of Northern Sami). The platform keys every language on ISO codes, converted from the inventory's three-letter ids; the data packages declare `sv` from their next release (inventory-app#2837). Major: a website whose data package still declares `se` gets no Swedish texts from this version, so take it together with that package.
+
+### Changed
+
+- **`se.json` → `sv.json`** in core, layout, catalogue, sheet, record, exhibition, timeline, partner, standalone, minisite and search; `sv` in the `standalone`, `minisite` and `search` languages of `namespaces.json`. No text changes.
+
+### Added
+
+- **The check refuses a file named after a legacy MWNF code** (`se`, `ch`, `si`), in this repository and in a website's `locales/`, and names the ISO one (`sv`, `zh`, `sl`).
+
 ## 6.21.0 (2026-11-15)
 
 A gallery item sheet's two related headings in Arabic and Spanish, the gallery sheets' translated languages. No entry is removed or renamed.

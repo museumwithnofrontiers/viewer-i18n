@@ -47,8 +47,8 @@ preferred over the generic one.
 | `core.action.back` | 3:back | ar de es fr it |
 | `core.action.close` | 3:museum_home_com_close | de es fr it pt tr |
 | `core.footer.aboutMwnf` | 3:footer1 (it pt tr); ar de es fr as in `gallery.footer.aboutMwnf`, which it replaced | ar de es fr it pt tr |
-| `core.footer.contact` | 3:footer2 (fr it pt se tr); ar de es as in `gallery.footer.contact`, which it replaced | ar de es fr it pt se tr |
-| `core.footer.cookies` | 3:cookie_policy (de es fr it pt se tr); ar as in `gallery.footer.cookies`, which it replaced | ar de es fr it pt se tr |
+| `core.footer.contact` | 3:footer2 (fr it pt sv tr); ar de es as in `gallery.footer.contact`, which it replaced | ar de es fr it pt sv tr |
+| `core.footer.cookies` | 3:cookie_policy (de es fr it pt sv tr); ar as in `gallery.footer.cookies`, which it replaced | ar de es fr it pt sv tr |
 | `core.footer.copyright` | ar de es fr as in `gallery.footer.copyright`, which it replaced | ar de es fr |
 | `core.footer.credits` | 3:footer4 (tr); ar de es fr as in `gallery.footer.credits`, which it replaced | ar de es fr tr |
 | `core.footer.legalNotice` | de as in `gallery.footer.legalNotice`, which it replaced | de |
@@ -64,7 +64,7 @@ preferred over the generic one.
 | `core.nav.timeline` | ar de es fr as in `gallery.nav.timeline`, which it replaced | ar de es fr |
 | `core.pagination.next` / `previous` | 3:Next / 3:Previous | ar es fr |
 | `core.project.explorePartners` | 3:dia_supporttexthead2 | ar es fr |
-| `core.project.islamicArt` | 3:dia_supporttexthead | ar es fr pt se tr (de/it: the data package's own names) |
+| `core.project.islamicArt` | 3:dia_supporttexthead | ar es fr pt sv tr (de/it: the data package's own names) |
 | `core.project.galleries` | 3:gn_galleries | ar |
 | `core.project.sharingHistory` | 4:my_museum_select_sh | ar |
 | `core.section.about` | ar de es fr as in `gallery.section.about`, which it replaced | ar de es fr |
@@ -95,8 +95,8 @@ preferred over the generic one.
 | `partner.list.institutions` | 4:museum_home_pm | es fr |
 | `partner.list.museums` | 3:pm_home_partner_museums | ar es fr |
 | `record.action.addToCollection` | 4:add_to_collection | ar es fr |
-| `record.action.download` | 3:gn_download | ar es fr it pt se tr |
-| `record.action.downloadPdf` | 3:gn_aspdf_img | ar de es fr it pt se tr |
+| `record.action.download` | 3:gn_download | ar es fr it pt sv tr |
+| `record.action.downloadPdf` | 3:gn_aspdf_img | ar de es fr it pt sv tr |
 | `record.action.hideShortDescription` | 3:pc_hide_sdesc | ar es fr |
 | `record.action.viewShortDescription` | 4:pc_view_sdesc | ar de es fr |
 | `record.citation.in` | 3:gn_in | ar es fr it |
@@ -107,7 +107,7 @@ preferred over the generic one.
 | `record.glossary.instructions` | 4:Glos_Spell_popup_txt1 | ar es fr |
 | `record.media.photograph` | 4:db_photographer | ar de es fr it pt tr |
 | `record.related.description` | ar de es fr as in `gallery.related.description`, which it replaced | ar de es fr |
-| `record.related.exhibitions` | 13:sh_home_exhibitions | de it pt se tr |
+| `record.related.exhibitions` | 13:sh_home_exhibitions | de it pt sv tr |
 | `record.related.linkPending` | ar de es fr as in `gallery.item.linkPending`, which it replaced | ar de es fr |
 | `record.related.onDisplayIn` | 3:on_display_in | ar es fr |
 | `record.related.timelineForItem` | 4:pc_view_hcr_item | ar es fr |
@@ -174,8 +174,8 @@ preferred over the generic one.
 | `sheet.field.type` | 4:db_notice | ar cs de es fr it pt |
 | `sheet.field.workingNumber` | 4:db_workingnumber | ar cs de el es fr it pt tr |
 | `sheet.field.workshop` | 58:objWorkshop | ar de es fr it pt tr |
-| `standalone.footer.legalNotice` | 3:footer3 | ar de en es fr it pt se tr |
-| `standalone.identity.organisation` | 2:home_banner_title (es fr se) | es fr se |
+| `standalone.footer.legalNotice` | 3:footer3 | ar de en es fr it pt sv tr |
+| `standalone.identity.organisation` | 2:home_banner_title (es fr sv) | es fr sv |
 | `standalone.nav.database` | 6:home_database (pt tr) | pt tr |
 | `standalone.nav.exhibitions` | 6:home_exhibitions (ar) | ar |
 | `standalone.partner.others` | 4:pc_parnter_other (ar) | ar |
@@ -242,10 +242,12 @@ gallery client shipped in English only, and the `standalone.*` texts, which
 the three products carried in English only — was translated for this
 dictionary.
 
-`se` is Swedish. The data packages declare it with the legacy code `se`
-rather than the standard `sv`, and viewer-core matches codes as written, so
-the file is named after what the packages say. If the exporters ever move to
-`sv`, rename the six files in the same release.
+A language file is named after the language's ISO 639-1 code, never after
+the legacy MWNF code a source row carries: legacy's `translation.lang_id` is
+`se` for Swedish, and its words are under `sv` here (ISO 639-1 for `swe`).
+The language lists in the table above use the ISO codes too. The data
+packages declare ISO codes, converted from the inventory's three-letter ids
+through a fixed ISO table.
 
 ## The mini-sites' words (`minisite.*`)
 

@@ -43,6 +43,23 @@ export function languageOf(name) {
 }
 const BASE_LANGUAGE = 'en'
 
+// Legacy MWNF's two-letter codes that are not the ISO code of the language
+// they stood for. Each is the ISO 639-1 code of another language (Northern
+// Sami, Chamorro, Sinhala), which no MWNF website offers, so a file named
+// after one is a legacy code that slipped through: the platform keys languages
+// on ISO codes, converted from the inventory's three-letter ids.
+const LEGACY_CODES = Object.freeze({ se: 'sv', ch: 'zh', si: 'sl' })
+
+/** What is wrong with a file named after a legacy code, or null. */
+export function legacyCodeProblem(label, language) {
+  const iso = LEGACY_CODES[String(language).toLowerCase()]
+  if (!iso) return null
+  return (
+    `**${label}** is named after legacy MWNF's code for a language, not its ISO code. ` +
+    `Name it \`${iso}.json\`: the websites and their data packages use ISO 639-1 codes.`
+  )
+}
+
 // There is deliberately no rule here about HTML in a text. viewer-core's
 // Markdown pipeline escapes raw HTML rather than rendering it, so a tag a
 // translator types appears on the page as the characters they typed and can do
@@ -421,6 +438,11 @@ export function checkDictionary(dir) {
         )
         continue
       }
+      const legacy = legacyCodeProblem(label, language)
+      if (legacy) {
+        problems.push(legacy)
+        continue
+      }
       const data = readJson(join(nsDir, file), problems, label)
       if (!data) continue
       checkEntries(label, data, [namespace], problems)
@@ -521,6 +543,11 @@ export function checkSite(dir) {
           'way, so that two files cannot both claim it with only the filesystem ' +
           'deciding which one a reader gets.'
       )
+      continue
+    }
+    const legacy = legacyCodeProblem(label, language)
+    if (legacy) {
+      problems.push(legacy)
       continue
     }
     const data = readJson(join(localesDir, file), problems, label)
