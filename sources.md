@@ -23,6 +23,7 @@ preferred over the generic one.
 
 | Entry | Legacy word | Languages taken |
 |---|---|---|
+| `catalogue.facet.category` | 4:DatabaseSearchFormCriteria_categories | ar es fr |
 | `catalogue.facet.country` | 3:Country | ar de es fr it pt tr |
 | `catalogue.facet.endDate` | 3:end_date | ar |
 | `catalogue.facet.holdingInstitution` | 13:sh_db_holdingmuseum | ar cs de es fr it pt tr |
@@ -31,6 +32,7 @@ preferred over the generic one.
 | `catalogue.facet.startDate` | 3:start_date | ar es fr |
 | `catalogue.facet.subject` | 6:atrium_feedback_subject | ar es fr |
 | `catalogue.facet.type` | 13:sh_type | de it pt tr |
+| `catalogue.facet.theme` | 4:DatabaseSearchFormCriteria_themes | ar es fr |
 | `catalogue.field.artist` | 4:dbsearch_artist | ar es fr |
 | `catalogue.field.keywords` | 4:dbsearch_keywords | ar es fr |
 | `catalogue.field.location` | 4:dbsearch_location | ar es fr |

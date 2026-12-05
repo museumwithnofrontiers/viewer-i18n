@@ -5,6 +5,7 @@
   "catalogue.era.before": "Före",
   "catalogue.facet.any": "Alla",
   "catalogue.facet.artist": "Konstnär",
+  "catalogue.facet.category": "Category",
   "catalogue.facet.country": "Land",
   "catalogue.facet.dateFrom": "Datering (från år)",
   "catalogue.facet.dateTo": "Datering (till år)",
@@ -18,6 +19,7 @@
   "catalogue.facet.selectCountry": "Välj ett land",
   "catalogue.facet.startDate": "Startdatum",
   "catalogue.facet.subject": "Ämne",
+  "catalogue.facet.theme": "Theme",
   "catalogue.facet.toYear": "Till år",
   "catalogue.facet.type": "Typ",
   "catalogue.field.artist": "Architect / Artist / Master",
@@ -42,11 +44,13 @@
   "catalogue.results.heading": "Resultat",
   "catalogue.results.itemsFound": "Funna poster",
   "catalogue.results.monumentsFound": "Funna monument",
+  "catalogue.results.more": "Fler resultat",
   "catalogue.results.noResults": "Inga resultat",
   "catalogue.results.noResultsFilter": "Ingen post matchar det valda filtret.",
   "catalogue.results.noResultsSearch": "Ingen post matchar din sökning.",
   "catalogue.results.objects": "föremål",
   "catalogue.results.objectsFound": "Funna föremål",
+  "catalogue.results.openIn": "Öppna i",
   "catalogue.results.outOf": "av",
   "catalogue.results.resetFilters": "Återställ filtren",
   "catalogue.results.seeDatabaseEntry": "Visa posten i databasen",
@@ -71,5 +75,6 @@
   "catalogue.search.showAll": "Visa alla",
   "catalogue.search.submit": "Sök",
   "catalogue.search.summary": "Sökning",
-  "catalogue.search.tryNewSearch": "Prova en ny sökning."
+  "catalogue.search.tryNewSearch": "Prova en ny sökning.",
+  "catalogue.search.unavailable": "Sökningen är inte tillgänglig just nu. Försök igen senare."
 }

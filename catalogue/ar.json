@@ -5,6 +5,7 @@
   "catalogue.era.before": "قبل",
   "catalogue.facet.any": "الكل",
   "catalogue.facet.artist": "الفنان",
+  "catalogue.facet.category": "صنف أو فئة",
   "catalogue.facet.country": "البلد",
   "catalogue.facet.dateFrom": "التاريخ (من سنة)",
   "catalogue.facet.dateTo": "التاريخ (حتى سنة)",
@@ -18,6 +19,7 @@
   "catalogue.facet.selectCountry": "اختر بلداً",
   "catalogue.facet.startDate": "تاريخ البداية",
   "catalogue.facet.subject": "الموضوع",
+  "catalogue.facet.theme": "الموضوع",
   "catalogue.facet.toYear": "حتى سنة",
   "catalogue.facet.type": "النوع",
   "catalogue.field.artist": "المعماري / الفنان / المعلم",
@@ -42,11 +44,13 @@
   "catalogue.results.heading": "النتائج",
   "catalogue.results.itemsFound": "السجلات التي عُثر عليها",
   "catalogue.results.monumentsFound": "المباني التي عُثر عليها",
+  "catalogue.results.more": "المزيد من النتائج",
   "catalogue.results.noResults": "لا توجد نتائج",
   "catalogue.results.noResultsFilter": "لا يطابق أي سجل التصفية المختارة.",
   "catalogue.results.noResultsSearch": "لا يطابق أي سجل بحثك.",
   "catalogue.results.objects": "قطع",
   "catalogue.results.objectsFound": "القطع التي عُثر عليها",
+  "catalogue.results.openIn": "افتح في",
   "catalogue.results.outOf": "من أصل",
   "catalogue.results.resetFilters": "إعادة ضبط التصفية",
   "catalogue.results.seeDatabaseEntry": "عرض السجل في قاعدة البيانات",
@@ -71,5 +75,6 @@
   "catalogue.search.showAll": "عرض الكل",
   "catalogue.search.submit": "ابحث",
   "catalogue.search.summary": "البحث",
-  "catalogue.search.tryNewSearch": "جرّب بحثاً جديداً."
+  "catalogue.search.tryNewSearch": "جرّب بحثاً جديداً.",
+  "catalogue.search.unavailable": "البحث غير متاح حاليًا. يرجى المحاولة لاحقًا."
 }

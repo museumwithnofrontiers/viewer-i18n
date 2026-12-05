@@ -5,6 +5,7 @@
   "catalogue.era.before": "Před rokem",
   "catalogue.facet.any": "Vše",
   "catalogue.facet.artist": "Umělec",
+  "catalogue.facet.category": "Category",
   "catalogue.facet.country": "Země",
   "catalogue.facet.dateFrom": "Datace (od roku)",
   "catalogue.facet.dateTo": "Datace (do roku)",
@@ -18,6 +19,7 @@
   "catalogue.facet.selectCountry": "Vyberte zemi",
   "catalogue.facet.startDate": "Počáteční datum",
   "catalogue.facet.subject": "Námět",
+  "catalogue.facet.theme": "Theme",
   "catalogue.facet.toYear": "Do roku",
   "catalogue.facet.type": "Typ",
   "catalogue.field.artist": "Architect / Artist / Master",
@@ -42,11 +44,13 @@
   "catalogue.results.heading": "Výsledky",
   "catalogue.results.itemsFound": "Nalezené záznamy",
   "catalogue.results.monumentsFound": "Nalezené památky",
+  "catalogue.results.more": "Další výsledky",
   "catalogue.results.noResults": "Žádné výsledky",
   "catalogue.results.noResultsFilter": "Zvolenému filtru neodpovídá žádný záznam.",
   "catalogue.results.noResultsSearch": "Vašemu hledání neodpovídá žádný záznam.",
   "catalogue.results.objects": "děl",
   "catalogue.results.objectsFound": "Nalezená díla",
+  "catalogue.results.openIn": "Otevřít v",
   "catalogue.results.outOf": "z",
   "catalogue.results.resetFilters": "Zrušit filtry",
   "catalogue.results.seeDatabaseEntry": "Zobrazit záznam v databázi",
@@ -71,5 +75,6 @@
   "catalogue.search.showAll": "Zobrazit vše",
   "catalogue.search.submit": "Hledat",
   "catalogue.search.summary": "Hledání",
-  "catalogue.search.tryNewSearch": "Zkuste nové hledání."
+  "catalogue.search.tryNewSearch": "Zkuste nové hledání.",
+  "catalogue.search.unavailable": "Vyhledávání je momentálně nedostupné. Zkuste to prosím později."
 }

@@ -5,6 +5,7 @@
   "catalogue.era.before": "Prima del",
   "catalogue.facet.any": "Tutti",
   "catalogue.facet.artist": "Artista",
+  "catalogue.facet.category": "Category",
   "catalogue.facet.country": "Paese",
   "catalogue.facet.dateFrom": "Data (dall’anno)",
   "catalogue.facet.dateTo": "Data (fino all’anno)",
@@ -18,6 +19,7 @@
   "catalogue.facet.selectCountry": "Seleziona un paese",
   "catalogue.facet.startDate": "Data iniziale",
   "catalogue.facet.subject": "Soggetto",
+  "catalogue.facet.theme": "Theme",
   "catalogue.facet.toYear": "Fino all’anno",
   "catalogue.facet.type": "Tipo",
   "catalogue.field.artist": "Architect / Artist / Master",
@@ -42,11 +44,13 @@
   "catalogue.results.heading": "Risultati",
   "catalogue.results.itemsFound": "Schede trovate",
   "catalogue.results.monumentsFound": "Monumenti trovati",
+  "catalogue.results.more": "Altri risultati",
   "catalogue.results.noResults": "Nessun risultato",
   "catalogue.results.noResultsFilter": "Nessuna scheda corrisponde al filtro selezionato.",
   "catalogue.results.noResultsSearch": "Nessuna scheda corrisponde alla ricerca.",
   "catalogue.results.objects": "opere",
   "catalogue.results.objectsFound": "Opere trovate",
+  "catalogue.results.openIn": "Apri in",
   "catalogue.results.outOf": "su",
   "catalogue.results.resetFilters": "Reimposta i filtri",
   "catalogue.results.seeDatabaseEntry": "Vedi la scheda nella banca dati",
@@ -71,5 +75,6 @@
   "catalogue.search.showAll": "Mostra tutto",
   "catalogue.search.submit": "Cerca",
   "catalogue.search.summary": "Ricerca",
-  "catalogue.search.tryNewSearch": "Prova una nuova ricerca."
+  "catalogue.search.tryNewSearch": "Prova una nuova ricerca.",
+  "catalogue.search.unavailable": "La ricerca non è disponibile al momento. Riprovare più tardi."
 }

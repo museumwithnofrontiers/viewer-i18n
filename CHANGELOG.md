@@ -6,6 +6,9 @@ The labels of legacy's Database search form for the shared search component (inv
 
 - **catalogue.field.name**, **catalogue.field.location** and **catalogue.field.provenance**: legacy's `dbsearch_name`, `dbsearch_location`, `dbsearch_provenance` (translation group 4) in Arabic, Spanish and French, and Italian and Portuguese for provenance. The other languages carry the English, as legacy had nothing else.
 
+- **catalogue.facet.category** and **catalogue.facet.theme**: legacy's `DatabaseSearchFormCriteria_categories` and `_themes` (group 4) in Arabic, Spanish and French, for the tag filter.
+- **catalogue.search.unavailable**, **catalogue.results.more** and **catalogue.results.openIn**: the `search` namespace's `search.error.unavailable`, `search.results.more` and `search.results.openIn`, copied with their translations, so a standalone website's search component has them (its bundle has `catalogue`, not `search`).
+
 ### Changed
 
 - **catalogue.field.keywords**, **.other**, **.artist**, **.material** and **.patron** in Arabic, Spanish and French (and material in Italian and Portuguese): legacy's `dbsearch_*` translations replace the English copies. A French "Provenance" is kept although it reads as the English: it is the French word.
