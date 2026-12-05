@@ -31,6 +31,14 @@ preferred over the generic one.
 | `catalogue.facet.startDate` | 3:start_date | ar es fr |
 | `catalogue.facet.subject` | 6:atrium_feedback_subject | ar es fr |
 | `catalogue.facet.type` | 13:sh_type | de it pt tr |
+| `catalogue.field.artist` | 4:dbsearch_artist | ar es fr |
+| `catalogue.field.keywords` | 4:dbsearch_keywords | ar es fr |
+| `catalogue.field.location` | 4:dbsearch_location | ar es fr |
+| `catalogue.field.material` | 4:dbsearch_material | ar es fr it pt |
+| `catalogue.field.name` | 4:dbsearch_name | ar es fr |
+| `catalogue.field.other` | 4:dbsearch_other | ar es fr |
+| `catalogue.field.patron` | 4:dbsearch_patron | ar es fr |
+| `catalogue.field.provenance` | 4:dbsearch_provenance | ar es fr it pt |
 | `catalogue.filter.from` | 3:gn_databaseSearchFormCriteria_from | ar es fr |
 | `catalogue.filter.to` | 3:gn_databaseSearchFormCriteria_to | ar de es fr |
 | `catalogue.pagination.first` | 4:IslDyn_PageNav_First | ar es fr |
