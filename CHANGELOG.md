@@ -1,3 +1,11 @@
+## 7.2.0 (2026-12-07)
+
+The Publications site's "Get It From" label (inventory-app pass 10, S1): a book version's shop links ship in the package. No entry is removed or renamed.
+
+### Added
+
+- **publications.edition.getItFrom**: legacy book-client's `versionGetItFrom` ("Get It From: ", without its colon), which legacy had in English only; the other languages fall back to it, as legacy's page did.
+
 ## 7.1.0 (2026-12-05)
 
 The labels of legacy's Database search form for the shared search component (inventory-app search pass 6, S7): the field names in legacy's own words, in legacy's languages. No entry is removed or renamed.
