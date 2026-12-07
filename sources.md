@@ -391,7 +391,7 @@ legacy translated are in the other files (`versionEditionsOfLanguage`,
 | `publications.pagination.*` | written into PagesComponent.vue |
 | `publications.format.*` | the book API's types (`/api/type`): book, digp, ebook |
 | `publications.publication.languages` | versionLanguages |
-| `publications.edition.*` | versionEditionsOfLanguage, versionEditions, versionEdition, versionLookInside, versionCredits, versionAuthors, versionPhotographers, versionEditors, versionPages, versionImages, versionPlans, versionPublishers, versionISBN, versionAbout, versionMoreAbout |
+| `publications.edition.*` | versionEditionsOfLanguage, versionEditions, versionEdition, versionLookInside, versionCredits, versionAuthors, versionPhotographers, versionEditors, versionGetItFrom (English only in legacy), versionPages, versionImages, versionPlans, versionPublishers, versionISBN, versionAbout, versionMoreAbout |
 | `publications.theme.*` | books_themes_names, by the theme's English name (ar de es fr it pt tr) |
 | `publications.footer.*` | the portal footer (`/api/footer`): its four columns and its bottom line |
 
