@@ -1,3 +1,11 @@
+## 7.2.1 (2026-12-07)
+
+Inventory-app V5/OA3 sweep: the galleries' timeline intro links to the new product sites. No entry is added, removed or renamed.
+
+### Changed
+
+- **gallery.timeline.intro**, every language: the links to *Discover Islamic Art*, *Discover Baroque Art* and *Sharing History* go to the new sites (`https://museumwithnofrontiers.github.io/islamicart/#/`, `…/baroqueart/#/`, `…/sharinghistory/#/`) instead of legacy's `islamicart.museumwnf.org/`, `baroqueart.museumwnf.org/` and `sharinghistory.museumwnf.org/`, as viewer-core's legacy-address table maps them. The words are unchanged.
+
 ## 7.2.0 (2026-12-07)
 
 Inventory-app pass 10: the Publications site's "Get It From" label (S1), and the galleries' and exhibitions' link to the overall MWNF Database opens the global search (OD). No entry is removed or renamed.
