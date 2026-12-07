@@ -1,10 +1,14 @@
 ## 7.2.0 (2026-12-07)
 
-The Publications site's "Get It From" label (inventory-app pass 10, S1): a book version's shop links ship in the package. No entry is removed or renamed.
+Inventory-app pass 10: the Publications site's "Get It From" label (S1), and the galleries' and exhibitions' link to the overall MWNF Database opens the global search (OD). No entry is removed or renamed.
 
 ### Added
 
 - **publications.edition.getItFrom**: legacy book-client's `versionGetItFrom` ("Get It From: ", without its colon), which legacy had in English only; the other languages fall back to it, as legacy's page did.
+
+### Changed
+
+- **gallery.collection.intro**, **gallery.collection.introAfterName** and **exhibition.collection.intro**, every language: the "overall MWNF Database" link goes to the global search (`https://museumwithnofrontiers.github.io/search/`, viewer-core's `GLOBAL_SEARCH_URL`) instead of legacy's `www.museumwnf.org/database_searchform.php`. The words are unchanged.
 
 ## 7.1.0 (2026-12-05)
 
