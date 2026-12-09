@@ -1,3 +1,14 @@
+## 7.3.1 (2026-12-10)
+
+Inventory-app M19, readable addresses (ADR 009): the in-site links of the gallery and exhibition texts use the new address grammar. No entry is added, removed or renamed; the words are unchanged.
+
+### Changed
+
+- **The "all items" link** of `exhibition.search.noResults`, every language: `#/search/results?q=all-items` instead of `#/search?q=all-items`.
+- **The collection results link** of the gallery and exhibition texts that have one, every language: `#/collection/results` instead of `#/collection-results`.
+
+The old shapes still redirect on viewer-layout 4.0.0. viewer-core 5.0.0 writes every such link in the language the visitor reads (`#/fr/themes`), so a text never names a language.
+
 ## 7.3.0 (2026-12-09)
 
 My Collection (inventory-app #2427), the site that replaces legacy's "Add to My Collection". No entry is added, removed or renamed.
