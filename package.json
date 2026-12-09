@@ -1,6 +1,6 @@
 {
   "name": "@museumwnf/viewer-i18n",
-  "version": "7.2.1",
+  "version": "7.3.0",
   "description": "Shared static texts for the MWNF website platform: the core, layout, catalogue, sheet, record, gallery, exhibition, timeline, partner, standalone, minisite, minisiteBaroque, minisiteSharingHistory, minisiteArtIntro, publications, travels and search namespaces.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE.md",
@@ -28,6 +28,7 @@
     "./publications": "./dist/publications/index.js",
     "./travels": "./dist/travels/index.js",
     "./search": "./dist/search/index.js",
+    "./mycollection": "./dist/mycollection/index.js",
     "./namespaces.json": "./namespaces.json",
     "./package.json": "./package.json"
   },
