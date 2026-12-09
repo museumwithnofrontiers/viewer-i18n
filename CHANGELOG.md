@@ -377,8 +377,7 @@ Additive: every existing entry keeps its text.
   legacy's exhibitions offered (ar de en es fr it pt se tr), legacy's words
   (groups 2, 3 and 6) as they were. Read by viewer-layout's ./minisite.
 - **The minisite bundle** (@museumwnf/viewer-i18n/minisite): core +
-  layout + 
-ecord + minisite, for websites of class minisite, in those
+  layout + ecord + minisite, for websites of class minisite, in those
   nine languages.
 ## 6.1.0 (2026-10-20)
 
