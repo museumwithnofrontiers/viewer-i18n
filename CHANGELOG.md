@@ -1,3 +1,15 @@
+## 7.3.0 (2026-12-09)
+
+My Collection (inventory-app #2427), the site that replaces legacy's "Add to My Collection". No entry is added, removed or renamed.
+
+### Added
+
+- **The `mycollection` bundle** (`@museumwnf/viewer-i18n/mycollection`): `core` and `layout`, in the eleven languages of the portal chrome (ar, cs, de, el, en, es, fr, it, pt, sv, tr), for the My Collection site (`"viewerI18n": { "class": "mycollection", "namespace": "mycollection" }`). Its own texts stay in its own `locales/`, as every site's.
+
+### Checked
+
+- Every family already has its "My Collection" menu label and its "Add to My Collection" link label in every language it offers: `core.nav.myCollection` and `record.action.addToCollection` (11 languages), `minisite.menu.myCollection` (9), `minisiteBaroque.menu.myCollection` (en, it), `minisiteSharingHistory.menu.myCollection` and its tip (en). They keep legacy's wording.
+
 ## 7.2.1 (2026-12-07)
 
 Inventory-app V5/OA3 sweep: the galleries' timeline intro links to the new product sites. No entry is added, removed or renamed.

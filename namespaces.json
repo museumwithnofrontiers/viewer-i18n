@@ -10,7 +10,8 @@
     "minisiteArtIntro": ["core", "layout", "record", "minisiteArtIntro"],
     "publications": ["core", "layout", "publications"],
     "travels": ["core", "layout", "record", "travels"],
-    "search": ["core", "layout", "catalogue", "search"]
+    "search": ["core", "layout", "catalogue", "search"],
+    "mycollection": ["core", "layout"]
   },
   "languages": {
     "standalone": ["ar", "cs", "de", "el", "en", "es", "fr", "it", "pt", "sv", "tr"],
@@ -22,6 +23,7 @@
     "minisiteArtIntro": ["ar", "en", "es", "fr"],
     "publications": ["en"],
     "travels": ["de", "en", "es", "fr", "it", "pt", "tr"],
-    "search": ["ar", "cs", "de", "el", "en", "es", "fr", "it", "pt", "sv", "tr"]
+    "search": ["ar", "cs", "de", "el", "en", "es", "fr", "it", "pt", "sv", "tr"],
+    "mycollection": ["ar", "cs", "de", "el", "en", "es", "fr", "it", "pt", "sv", "tr"]
   }
 }
