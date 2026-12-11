@@ -205,12 +205,17 @@ texts as much as it governs the data packages.
 
 1. Merge to `main` via a pull request (CI validates the texts and builds every
    website against the packed tarball).
-2. Create a GitHub release tagged `vX.Y.Z` — CI publishes to npmjs (versions up
-   to 3.0.1, published as `@metanull/viewer-i18n`, remain available on GitHub
-   Packages, frozen; no new version is published there).
+2. In the Actions tab, "Run workflow" on **Release** with the version `X.Y.Z`
+   that `package.json` and `CHANGELOG.md` on `main` hold. It checks both, creates
+   the tag `vX.Y.Z` and the GitHub Release (with that CHANGELOG section as its
+   notes), publishes to npmjs through trusted publishing, then propagates the
+   version to the websites. Publishing a GitHub Release by hand does the same.
+   Never publish from a laptop.
+   Versions up to 3.0.1, published as `@metanull/viewer-i18n`, remain
+   available on GitHub Packages, frozen; no new version is published there.
 3. Semver: **patch** = a text changed; **minor** = an entry or a language
    added; **major** = an entry renamed or removed.
 
-Websites receive it through the platform's propagation run — see
+Websites receive it through the propagation that follows the release — see
 [MAINTENANCE.md](https://github.com/museumwithnofrontiers/viewer-workflows/blob/main/MAINTENANCE.md)
 in `viewer-workflows`.
